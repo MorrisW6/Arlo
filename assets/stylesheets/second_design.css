@@ -1,0 +1,62 @@
+body {
+    background-color: #293681;
+    width: 100%;
+}
+
+.nav {
+    border-bottom: 2px black solid;
+    width: 100%;
+    margin-bottom: 1%;
+}
+
+a,button {
+    font-family: "Audiowide",sans-serif;
+}
+
+img {
+    height: 200px;
+    width: 200px;
+}
+
+.section {
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.charge {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15%;
+}
+
+.silence-ready {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5%;
+}
+
+.lamps {
+    height: 20px;
+    width: 20px;
+    background-color: white;
+}
+
+.section.offense {
+    background-color: #d72d27;
+}
+
+.section.detection {
+    background-color: #41ab5d;
+}
+
+.section.silence {
+    background-color: #F3C623;
+}
+
+.charged {
+    background-color: green;
+}
